@@ -1,0 +1,6 @@
+{
+  "name": "Career Bachao",
+  "description": "Your personal AI career companion from Class 10 to your dream career — discover your Career DNA, follow daily missions on Career GPS, recalculate with Rescue Mode, and chat with Bachao Copilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
